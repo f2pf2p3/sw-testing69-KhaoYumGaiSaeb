@@ -32,9 +32,10 @@ Therac-25 (1985-1987)
 ## แหล่งอ้างอิง
 
 - Nancy G. Leveson and Clark S. Turner, "An Investigation of the Therac-25 Accidents", IEEE Computer, Vol. 26, No. 7, pp. 18–41, July 1993. (เอกสารวิเคราะห์ต้นฉบับที่ได้รับการอ้างอิงมากที่สุดในวงการวิศวกรรมซอฟต์แวร์)
-- ลิงก์อ่านต้นฉบับ: https://sunnyday.mit.edu/papers/therac.pdf
+    ลิงก์อ่านต้นฉบับ: https://sunnyday.mit.edu/papers/therac.pdf
+
 - Nancy G. Leveson, "Medical Devices: The Therac-25", MIT (บทสรุปเชิงวิศวกรรมและสาเหตุความผิดพลาดของซอฟต์แวร์)
-- ลิงก์: https://web.mit.edu/6.033/2003/wwwdocs/papers/therac.pdf
+    ลิงก์: https://web.mit.edu/6.033/2003/wwwdocs/papers/therac.pdf
 
 ## การใช้ AI
 
