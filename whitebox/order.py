@@ -5,7 +5,7 @@ def dertermine_order(credit, star_client, stock):
         else:
             return "Wait"
     else:
-        if star_client == "Yes"
+        if star_client == "Yes":
             if stock == "Sufficient":
                 return "Accept"
             else:
